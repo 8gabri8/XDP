@@ -1,0 +1,603 @@
+gene_set,source,gene,mouse_gene,mean_WT_log2FC
+GO:0031960 response to corticosteroid,"GO + descendants (QuickGO, human Swiss-Prot)",AANAT,,
+GO:0031960 response to corticosteroid,"GO + descendants (QuickGO, human Swiss-Prot)",ABCA3,,
+GO:0031960 response to corticosteroid,"GO + descendants (QuickGO, human Swiss-Prot)",ADAM9,,
+GO:0031960 response to corticosteroid,"GO + descendants (QuickGO, human Swiss-Prot)",AGL,,
+GO:0031960 response to corticosteroid,"GO + descendants (QuickGO, human Swiss-Prot)",AIFM1,,
+GO:0031960 response to corticosteroid,"GO + descendants (QuickGO, human Swiss-Prot)",AKR1C3,,
+GO:0031960 response to corticosteroid,"GO + descendants (QuickGO, human Swiss-Prot)",ALAD,,
+GO:0031960 response to corticosteroid,"GO + descendants (QuickGO, human Swiss-Prot)",ALPL,,
+GO:0031960 response to corticosteroid,"GO + descendants (QuickGO, human Swiss-Prot)",ANXA1,,
+GO:0031960 response to corticosteroid,"GO + descendants (QuickGO, human Swiss-Prot)",AQP1,,
+GO:0031960 response to corticosteroid,"GO + descendants (QuickGO, human Swiss-Prot)",AREG,,
+GO:0031960 response to corticosteroid,"GO + descendants (QuickGO, human Swiss-Prot)",ASS1,,
+GO:0031960 response to corticosteroid,"GO + descendants (QuickGO, human Swiss-Prot)",ATP5F1A,,
+GO:0031960 response to corticosteroid,"GO + descendants (QuickGO, human Swiss-Prot)",AVPR1A,,
+GO:0031960 response to corticosteroid,"GO + descendants (QuickGO, human Swiss-Prot)",AXIN2,,
+GO:0031960 response to corticosteroid,"GO + descendants (QuickGO, human Swiss-Prot)",BCHE,,
+GO:0031960 response to corticosteroid,"GO + descendants (QuickGO, human Swiss-Prot)",BCL2L11,,
+GO:0031960 response to corticosteroid,"GO + descendants (QuickGO, human Swiss-Prot)",BGLAP,,
+GO:0031960 response to corticosteroid,"GO + descendants (QuickGO, human Swiss-Prot)",BMP6,,
+GO:0031960 response to corticosteroid,"GO + descendants (QuickGO, human Swiss-Prot)",CAD,,
+GO:0031960 response to corticosteroid,"GO + descendants (QuickGO, human Swiss-Prot)",CALCR,,
+GO:0031960 response to corticosteroid,"GO + descendants (QuickGO, human Swiss-Prot)",CALM3,,
+GO:0031960 response to corticosteroid,"GO + descendants (QuickGO, human Swiss-Prot)",CARD9,,
+GO:0031960 response to corticosteroid,"GO + descendants (QuickGO, human Swiss-Prot)",CARTPT,,
+GO:0031960 response to corticosteroid,"GO + descendants (QuickGO, human Swiss-Prot)",CASP3,,
+GO:0031960 response to corticosteroid,"GO + descendants (QuickGO, human Swiss-Prot)",CASP9,,
+GO:0031960 response to corticosteroid,"GO + descendants (QuickGO, human Swiss-Prot)",CCND1,,
+GO:0031960 response to corticosteroid,"GO + descendants (QuickGO, human Swiss-Prot)",CDO1,,
+GO:0031960 response to corticosteroid,"GO + descendants (QuickGO, human Swiss-Prot)",CFLAR,,
+GO:0031960 response to corticosteroid,"GO + descendants (QuickGO, human Swiss-Prot)",CLDN1,,
+GO:0031960 response to corticosteroid,"GO + descendants (QuickGO, human Swiss-Prot)",CPN1,,
+GO:0031960 response to corticosteroid,"GO + descendants (QuickGO, human Swiss-Prot)",CPS1,,
+GO:0031960 response to corticosteroid,"GO + descendants (QuickGO, human Swiss-Prot)",CSN1S1,,
+GO:0031960 response to corticosteroid,"GO + descendants (QuickGO, human Swiss-Prot)",CYBA,,
+GO:0031960 response to corticosteroid,"GO + descendants (QuickGO, human Swiss-Prot)",CYBB,,
+GO:0031960 response to corticosteroid,"GO + descendants (QuickGO, human Swiss-Prot)",DUSP1,,
+GO:0031960 response to corticosteroid,"GO + descendants (QuickGO, human Swiss-Prot)",EDN1,,
+GO:0031960 response to corticosteroid,"GO + descendants (QuickGO, human Swiss-Prot)",EPO,,
+GO:0031960 response to corticosteroid,"GO + descendants (QuickGO, human Swiss-Prot)",ERRFI1,,
+GO:0031960 response to corticosteroid,"GO + descendants (QuickGO, human Swiss-Prot)",FAM107A,,
+GO:0031960 response to corticosteroid,"GO + descendants (QuickGO, human Swiss-Prot)",FECH,,
+GO:0031960 response to corticosteroid,"GO + descendants (QuickGO, human Swiss-Prot)",FLT3,,
+GO:0031960 response to corticosteroid,"GO + descendants (QuickGO, human Swiss-Prot)",FOS,,
+GO:0031960 response to corticosteroid,"GO + descendants (QuickGO, human Swiss-Prot)",FOSB,,
+GO:0031960 response to corticosteroid,"GO + descendants (QuickGO, human Swiss-Prot)",FOXO3,,
+GO:0031960 response to corticosteroid,"GO + descendants (QuickGO, human Swiss-Prot)",GBA1,,
+GO:0031960 response to corticosteroid,"GO + descendants (QuickGO, human Swiss-Prot)",GHR,,
+GO:0031960 response to corticosteroid,"GO + descendants (QuickGO, human Swiss-Prot)",GHRHR,,
+GO:0031960 response to corticosteroid,"GO + descendants (QuickGO, human Swiss-Prot)",GHSR,,
+GO:0031960 response to corticosteroid,"GO + descendants (QuickGO, human Swiss-Prot)",GLB1,,
+GO:0031960 response to corticosteroid,"GO + descendants (QuickGO, human Swiss-Prot)",GOT1,,
+GO:0031960 response to corticosteroid,"GO + descendants (QuickGO, human Swiss-Prot)",GPER1,,
+GO:0031960 response to corticosteroid,"GO + descendants (QuickGO, human Swiss-Prot)",GRM5,,
+GO:0031960 response to corticosteroid,"GO + descendants (QuickGO, human Swiss-Prot)",GSK3A,,
+GO:0031960 response to corticosteroid,"GO + descendants (QuickGO, human Swiss-Prot)",GSK3B,,
+GO:0031960 response to corticosteroid,"GO + descendants (QuickGO, human Swiss-Prot)",GSTP1,,
+GO:0031960 response to corticosteroid,"GO + descendants (QuickGO, human Swiss-Prot)",HCN2,,
+GO:0031960 response to corticosteroid,"GO + descendants (QuickGO, human Swiss-Prot)",HMGCS2,,
+GO:0031960 response to corticosteroid,"GO + descendants (QuickGO, human Swiss-Prot)",HNRNPU,,
+GO:0031960 response to corticosteroid,"GO + descendants (QuickGO, human Swiss-Prot)",HSD11B2,,
+GO:0031960 response to corticosteroid,"GO + descendants (QuickGO, human Swiss-Prot)",IGFBP2,,
+GO:0031960 response to corticosteroid,"GO + descendants (QuickGO, human Swiss-Prot)",IGFBP7,,
+GO:0031960 response to corticosteroid,"GO + descendants (QuickGO, human Swiss-Prot)",IL10,,
+GO:0031960 response to corticosteroid,"GO + descendants (QuickGO, human Swiss-Prot)",IL1RN,,
+GO:0031960 response to corticosteroid,"GO + descendants (QuickGO, human Swiss-Prot)",IL22,,
+GO:0031960 response to corticosteroid,"GO + descendants (QuickGO, human Swiss-Prot)",IL6,,
+GO:0031960 response to corticosteroid,"GO + descendants (QuickGO, human Swiss-Prot)",INHBA,,
+GO:0031960 response to corticosteroid,"GO + descendants (QuickGO, human Swiss-Prot)",ISL1,,
+GO:0031960 response to corticosteroid,"GO + descendants (QuickGO, human Swiss-Prot)",KLF9,,
+GO:0031960 response to corticosteroid,"GO + descendants (QuickGO, human Swiss-Prot)",KRAS,,
+GO:0031960 response to corticosteroid,"GO + descendants (QuickGO, human Swiss-Prot)",LCAT,,
+GO:0031960 response to corticosteroid,"GO + descendants (QuickGO, human Swiss-Prot)",MAP2K1,,
+GO:0031960 response to corticosteroid,"GO + descendants (QuickGO, human Swiss-Prot)",MDK,,
+GO:0031960 response to corticosteroid,"GO + descendants (QuickGO, human Swiss-Prot)",MSTN,,
+GO:0031960 response to corticosteroid,"GO + descendants (QuickGO, human Swiss-Prot)",MT-ND3,,
+GO:0031960 response to corticosteroid,"GO + descendants (QuickGO, human Swiss-Prot)",NEFL,,
+GO:0031960 response to corticosteroid,"GO + descendants (QuickGO, human Swiss-Prot)",NEUROD1,,
+GO:0031960 response to corticosteroid,"GO + descendants (QuickGO, human Swiss-Prot)",NR3C1,,
+GO:0031960 response to corticosteroid,"GO + descendants (QuickGO, human Swiss-Prot)",OXT,,
+GO:0031960 response to corticosteroid,"GO + descendants (QuickGO, human Swiss-Prot)",PARP1,,
+GO:0031960 response to corticosteroid,"GO + descendants (QuickGO, human Swiss-Prot)",PCK1,,
+GO:0031960 response to corticosteroid,"GO + descendants (QuickGO, human Swiss-Prot)",PCK2,,
+GO:0031960 response to corticosteroid,"GO + descendants (QuickGO, human Swiss-Prot)",PCNA,,
+GO:0031960 response to corticosteroid,"GO + descendants (QuickGO, human Swiss-Prot)",PDCD7,,
+GO:0031960 response to corticosteroid,"GO + descendants (QuickGO, human Swiss-Prot)",PDX1,,
+GO:0031960 response to corticosteroid,"GO + descendants (QuickGO, human Swiss-Prot)",PIK3CA,,
+GO:0031960 response to corticosteroid,"GO + descendants (QuickGO, human Swiss-Prot)",POR,,
+GO:0031960 response to corticosteroid,"GO + descendants (QuickGO, human Swiss-Prot)",PRKCA,,
+GO:0031960 response to corticosteroid,"GO + descendants (QuickGO, human Swiss-Prot)",PRKN,,
+GO:0031960 response to corticosteroid,"GO + descendants (QuickGO, human Swiss-Prot)",PTGDS,,
+GO:0031960 response to corticosteroid,"GO + descendants (QuickGO, human Swiss-Prot)",PTPRC,,
+GO:0031960 response to corticosteroid,"GO + descendants (QuickGO, human Swiss-Prot)",PTPRU,,
+GO:0031960 response to corticosteroid,"GO + descendants (QuickGO, human Swiss-Prot)",REST,,
+GO:0031960 response to corticosteroid,"GO + descendants (QuickGO, human Swiss-Prot)",RPL27,,
+GO:0031960 response to corticosteroid,"GO + descendants (QuickGO, human Swiss-Prot)",S100B,,
+GO:0031960 response to corticosteroid,"GO + descendants (QuickGO, human Swiss-Prot)",SCGB1A1,,
+GO:0031960 response to corticosteroid,"GO + descendants (QuickGO, human Swiss-Prot)",SCNN1A,,
+GO:0031960 response to corticosteroid,"GO + descendants (QuickGO, human Swiss-Prot)",SCNN1B,,
+GO:0031960 response to corticosteroid,"GO + descendants (QuickGO, human Swiss-Prot)",SCNN1D,,
+GO:0031960 response to corticosteroid,"GO + descendants (QuickGO, human Swiss-Prot)",SCNN1G,,
+GO:0031960 response to corticosteroid,"GO + descendants (QuickGO, human Swiss-Prot)",SERPINF1,,
+GO:0031960 response to corticosteroid,"GO + descendants (QuickGO, human Swiss-Prot)",SH3RF1,,
+GO:0031960 response to corticosteroid,"GO + descendants (QuickGO, human Swiss-Prot)",SLC12A3,,
+GO:0031960 response to corticosteroid,"GO + descendants (QuickGO, human Swiss-Prot)",SLIT2,,
+GO:0031960 response to corticosteroid,"GO + descendants (QuickGO, human Swiss-Prot)",SLIT3,,
+GO:0031960 response to corticosteroid,"GO + descendants (QuickGO, human Swiss-Prot)",SOX30,,
+GO:0031960 response to corticosteroid,"GO + descendants (QuickGO, human Swiss-Prot)",SRD5A1,,
+GO:0031960 response to corticosteroid,"GO + descendants (QuickGO, human Swiss-Prot)",SSTR2,,
+GO:0031960 response to corticosteroid,"GO + descendants (QuickGO, human Swiss-Prot)",SSTR4,,
+GO:0031960 response to corticosteroid,"GO + descendants (QuickGO, human Swiss-Prot)",SSTR5,,
+GO:0031960 response to corticosteroid,"GO + descendants (QuickGO, human Swiss-Prot)",STC1,,
+GO:0031960 response to corticosteroid,"GO + descendants (QuickGO, human Swiss-Prot)",STK39,,
+GO:0031960 response to corticosteroid,"GO + descendants (QuickGO, human Swiss-Prot)",TAT,,
+GO:0031960 response to corticosteroid,"GO + descendants (QuickGO, human Swiss-Prot)",TBX2,,
+GO:0031960 response to corticosteroid,"GO + descendants (QuickGO, human Swiss-Prot)",TBX21,,
+GO:0031960 response to corticosteroid,"GO + descendants (QuickGO, human Swiss-Prot)",TDO2,,
+GO:0031960 response to corticosteroid,"GO + descendants (QuickGO, human Swiss-Prot)",TFAP4,,
+GO:0031960 response to corticosteroid,"GO + descendants (QuickGO, human Swiss-Prot)",TGFB1,,
+GO:0031960 response to corticosteroid,"GO + descendants (QuickGO, human Swiss-Prot)",TNF,,
+GO:0031960 response to corticosteroid,"GO + descendants (QuickGO, human Swiss-Prot)",TRIM63,,
+GO:0031960 response to corticosteroid,"GO + descendants (QuickGO, human Swiss-Prot)",UBE2L3,,
+GO:0031960 response to corticosteroid,"GO + descendants (QuickGO, human Swiss-Prot)",UCN,,
+GO:0031960 response to corticosteroid,"GO + descendants (QuickGO, human Swiss-Prot)",UCN3,,
+GO:0031960 response to corticosteroid,"GO + descendants (QuickGO, human Swiss-Prot)",UCP2,,
+GO:0031960 response to corticosteroid,"GO + descendants (QuickGO, human Swiss-Prot)",UCP3,,
+GO:0031960 response to corticosteroid,"GO + descendants (QuickGO, human Swiss-Prot)",UGT1A1,,
+GO:0031960 response to corticosteroid,"GO + descendants (QuickGO, human Swiss-Prot)",UGT1A10,,
+GO:0031960 response to corticosteroid,"GO + descendants (QuickGO, human Swiss-Prot)",UGT1A3,,
+GO:0031960 response to corticosteroid,"GO + descendants (QuickGO, human Swiss-Prot)",UGT1A4,,
+GO:0031960 response to corticosteroid,"GO + descendants (QuickGO, human Swiss-Prot)",UGT1A5,,
+GO:0031960 response to corticosteroid,"GO + descendants (QuickGO, human Swiss-Prot)",UGT1A6,,
+GO:0031960 response to corticosteroid,"GO + descendants (QuickGO, human Swiss-Prot)",UGT1A7,,
+GO:0031960 response to corticosteroid,"GO + descendants (QuickGO, human Swiss-Prot)",UGT1A8,,
+GO:0031960 response to corticosteroid,"GO + descendants (QuickGO, human Swiss-Prot)",UGT1A9,,
+GO:0031960 response to corticosteroid,"GO + descendants (QuickGO, human Swiss-Prot)",USP8,,
+GO:0031960 response to corticosteroid,"GO + descendants (QuickGO, human Swiss-Prot)",WNK4,,
+GO:0031960 response to corticosteroid,"GO + descendants (QuickGO, human Swiss-Prot)",WNT7B,,
+GO:0031960 response to corticosteroid,"GO + descendants (QuickGO, human Swiss-Prot)",ZFP36,,
+GO:0031960 response to corticosteroid,"GO + descendants (QuickGO, human Swiss-Prot)",ZFP36L1,,
+GO:0031960 response to corticosteroid,"GO + descendants (QuickGO, human Swiss-Prot)",ZFP36L2,,
+GO:0031960 response to corticosteroid,"GO + descendants (QuickGO, human Swiss-Prot)",ZNF764,,
+GO:0051384 response to glucocorticoid,"GO + descendants (QuickGO, human Swiss-Prot)",AANAT,,
+GO:0051384 response to glucocorticoid,"GO + descendants (QuickGO, human Swiss-Prot)",ABCA3,,
+GO:0051384 response to glucocorticoid,"GO + descendants (QuickGO, human Swiss-Prot)",ADAM9,,
+GO:0051384 response to glucocorticoid,"GO + descendants (QuickGO, human Swiss-Prot)",AGL,,
+GO:0051384 response to glucocorticoid,"GO + descendants (QuickGO, human Swiss-Prot)",ALAD,,
+GO:0051384 response to glucocorticoid,"GO + descendants (QuickGO, human Swiss-Prot)",ALPL,,
+GO:0051384 response to glucocorticoid,"GO + descendants (QuickGO, human Swiss-Prot)",ANXA1,,
+GO:0051384 response to glucocorticoid,"GO + descendants (QuickGO, human Swiss-Prot)",AQP1,,
+GO:0051384 response to glucocorticoid,"GO + descendants (QuickGO, human Swiss-Prot)",AREG,,
+GO:0051384 response to glucocorticoid,"GO + descendants (QuickGO, human Swiss-Prot)",ASS1,,
+GO:0051384 response to glucocorticoid,"GO + descendants (QuickGO, human Swiss-Prot)",ATP5F1A,,
+GO:0051384 response to glucocorticoid,"GO + descendants (QuickGO, human Swiss-Prot)",AVPR1A,,
+GO:0051384 response to glucocorticoid,"GO + descendants (QuickGO, human Swiss-Prot)",AXIN2,,
+GO:0051384 response to glucocorticoid,"GO + descendants (QuickGO, human Swiss-Prot)",BCHE,,
+GO:0051384 response to glucocorticoid,"GO + descendants (QuickGO, human Swiss-Prot)",BCL2L11,,
+GO:0051384 response to glucocorticoid,"GO + descendants (QuickGO, human Swiss-Prot)",BGLAP,,
+GO:0051384 response to glucocorticoid,"GO + descendants (QuickGO, human Swiss-Prot)",BMP6,,
+GO:0051384 response to glucocorticoid,"GO + descendants (QuickGO, human Swiss-Prot)",CAD,,
+GO:0051384 response to glucocorticoid,"GO + descendants (QuickGO, human Swiss-Prot)",CALCR,,
+GO:0051384 response to glucocorticoid,"GO + descendants (QuickGO, human Swiss-Prot)",CALM3,,
+GO:0051384 response to glucocorticoid,"GO + descendants (QuickGO, human Swiss-Prot)",CARTPT,,
+GO:0051384 response to glucocorticoid,"GO + descendants (QuickGO, human Swiss-Prot)",CASP3,,
+GO:0051384 response to glucocorticoid,"GO + descendants (QuickGO, human Swiss-Prot)",CASP9,,
+GO:0051384 response to glucocorticoid,"GO + descendants (QuickGO, human Swiss-Prot)",CCND1,,
+GO:0051384 response to glucocorticoid,"GO + descendants (QuickGO, human Swiss-Prot)",CDO1,,
+GO:0051384 response to glucocorticoid,"GO + descendants (QuickGO, human Swiss-Prot)",CFLAR,,
+GO:0051384 response to glucocorticoid,"GO + descendants (QuickGO, human Swiss-Prot)",CLDN1,,
+GO:0051384 response to glucocorticoid,"GO + descendants (QuickGO, human Swiss-Prot)",CPN1,,
+GO:0051384 response to glucocorticoid,"GO + descendants (QuickGO, human Swiss-Prot)",CPS1,,
+GO:0051384 response to glucocorticoid,"GO + descendants (QuickGO, human Swiss-Prot)",DUSP1,,
+GO:0051384 response to glucocorticoid,"GO + descendants (QuickGO, human Swiss-Prot)",EDN1,,
+GO:0051384 response to glucocorticoid,"GO + descendants (QuickGO, human Swiss-Prot)",EPO,,
+GO:0051384 response to glucocorticoid,"GO + descendants (QuickGO, human Swiss-Prot)",ERRFI1,,
+GO:0051384 response to glucocorticoid,"GO + descendants (QuickGO, human Swiss-Prot)",FAM107A,,
+GO:0051384 response to glucocorticoid,"GO + descendants (QuickGO, human Swiss-Prot)",FECH,,
+GO:0051384 response to glucocorticoid,"GO + descendants (QuickGO, human Swiss-Prot)",FLT3,,
+GO:0051384 response to glucocorticoid,"GO + descendants (QuickGO, human Swiss-Prot)",FOS,,
+GO:0051384 response to glucocorticoid,"GO + descendants (QuickGO, human Swiss-Prot)",FOSB,,
+GO:0051384 response to glucocorticoid,"GO + descendants (QuickGO, human Swiss-Prot)",FOXO3,,
+GO:0051384 response to glucocorticoid,"GO + descendants (QuickGO, human Swiss-Prot)",GBA1,,
+GO:0051384 response to glucocorticoid,"GO + descendants (QuickGO, human Swiss-Prot)",GHR,,
+GO:0051384 response to glucocorticoid,"GO + descendants (QuickGO, human Swiss-Prot)",GHRHR,,
+GO:0051384 response to glucocorticoid,"GO + descendants (QuickGO, human Swiss-Prot)",GHSR,,
+GO:0051384 response to glucocorticoid,"GO + descendants (QuickGO, human Swiss-Prot)",GLB1,,
+GO:0051384 response to glucocorticoid,"GO + descendants (QuickGO, human Swiss-Prot)",GOT1,,
+GO:0051384 response to glucocorticoid,"GO + descendants (QuickGO, human Swiss-Prot)",GRM5,,
+GO:0051384 response to glucocorticoid,"GO + descendants (QuickGO, human Swiss-Prot)",GSK3A,,
+GO:0051384 response to glucocorticoid,"GO + descendants (QuickGO, human Swiss-Prot)",GSK3B,,
+GO:0051384 response to glucocorticoid,"GO + descendants (QuickGO, human Swiss-Prot)",GSTP1,,
+GO:0051384 response to glucocorticoid,"GO + descendants (QuickGO, human Swiss-Prot)",HMGCS2,,
+GO:0051384 response to glucocorticoid,"GO + descendants (QuickGO, human Swiss-Prot)",HNRNPU,,
+GO:0051384 response to glucocorticoid,"GO + descendants (QuickGO, human Swiss-Prot)",HSD11B2,,
+GO:0051384 response to glucocorticoid,"GO + descendants (QuickGO, human Swiss-Prot)",IGFBP2,,
+GO:0051384 response to glucocorticoid,"GO + descendants (QuickGO, human Swiss-Prot)",IGFBP7,,
+GO:0051384 response to glucocorticoid,"GO + descendants (QuickGO, human Swiss-Prot)",IL10,,
+GO:0051384 response to glucocorticoid,"GO + descendants (QuickGO, human Swiss-Prot)",IL1RN,,
+GO:0051384 response to glucocorticoid,"GO + descendants (QuickGO, human Swiss-Prot)",IL22,,
+GO:0051384 response to glucocorticoid,"GO + descendants (QuickGO, human Swiss-Prot)",IL6,,
+GO:0051384 response to glucocorticoid,"GO + descendants (QuickGO, human Swiss-Prot)",ISL1,,
+GO:0051384 response to glucocorticoid,"GO + descendants (QuickGO, human Swiss-Prot)",KLF9,,
+GO:0051384 response to glucocorticoid,"GO + descendants (QuickGO, human Swiss-Prot)",KRAS,,
+GO:0051384 response to glucocorticoid,"GO + descendants (QuickGO, human Swiss-Prot)",LCAT,,
+GO:0051384 response to glucocorticoid,"GO + descendants (QuickGO, human Swiss-Prot)",MAP2K1,,
+GO:0051384 response to glucocorticoid,"GO + descendants (QuickGO, human Swiss-Prot)",MDK,,
+GO:0051384 response to glucocorticoid,"GO + descendants (QuickGO, human Swiss-Prot)",MSTN,,
+GO:0051384 response to glucocorticoid,"GO + descendants (QuickGO, human Swiss-Prot)",MT-ND3,,
+GO:0051384 response to glucocorticoid,"GO + descendants (QuickGO, human Swiss-Prot)",NEFL,,
+GO:0051384 response to glucocorticoid,"GO + descendants (QuickGO, human Swiss-Prot)",NEUROD1,,
+GO:0051384 response to glucocorticoid,"GO + descendants (QuickGO, human Swiss-Prot)",NR3C1,,
+GO:0051384 response to glucocorticoid,"GO + descendants (QuickGO, human Swiss-Prot)",OXT,,
+GO:0051384 response to glucocorticoid,"GO + descendants (QuickGO, human Swiss-Prot)",PCK1,,
+GO:0051384 response to glucocorticoid,"GO + descendants (QuickGO, human Swiss-Prot)",PCK2,,
+GO:0051384 response to glucocorticoid,"GO + descendants (QuickGO, human Swiss-Prot)",PCNA,,
+GO:0051384 response to glucocorticoid,"GO + descendants (QuickGO, human Swiss-Prot)",PDCD7,,
+GO:0051384 response to glucocorticoid,"GO + descendants (QuickGO, human Swiss-Prot)",PDX1,,
+GO:0051384 response to glucocorticoid,"GO + descendants (QuickGO, human Swiss-Prot)",PIK3CA,,
+GO:0051384 response to glucocorticoid,"GO + descendants (QuickGO, human Swiss-Prot)",POR,,
+GO:0051384 response to glucocorticoid,"GO + descendants (QuickGO, human Swiss-Prot)",PRKCA,,
+GO:0051384 response to glucocorticoid,"GO + descendants (QuickGO, human Swiss-Prot)",PRKN,,
+GO:0051384 response to glucocorticoid,"GO + descendants (QuickGO, human Swiss-Prot)",PTGDS,,
+GO:0051384 response to glucocorticoid,"GO + descendants (QuickGO, human Swiss-Prot)",PTPRU,,
+GO:0051384 response to glucocorticoid,"GO + descendants (QuickGO, human Swiss-Prot)",REST,,
+GO:0051384 response to glucocorticoid,"GO + descendants (QuickGO, human Swiss-Prot)",S100B,,
+GO:0051384 response to glucocorticoid,"GO + descendants (QuickGO, human Swiss-Prot)",SCGB1A1,,
+GO:0051384 response to glucocorticoid,"GO + descendants (QuickGO, human Swiss-Prot)",SERPINF1,,
+GO:0051384 response to glucocorticoid,"GO + descendants (QuickGO, human Swiss-Prot)",SLIT2,,
+GO:0051384 response to glucocorticoid,"GO + descendants (QuickGO, human Swiss-Prot)",SLIT3,,
+GO:0051384 response to glucocorticoid,"GO + descendants (QuickGO, human Swiss-Prot)",SRD5A1,,
+GO:0051384 response to glucocorticoid,"GO + descendants (QuickGO, human Swiss-Prot)",SSTR2,,
+GO:0051384 response to glucocorticoid,"GO + descendants (QuickGO, human Swiss-Prot)",SSTR4,,
+GO:0051384 response to glucocorticoid,"GO + descendants (QuickGO, human Swiss-Prot)",SSTR5,,
+GO:0051384 response to glucocorticoid,"GO + descendants (QuickGO, human Swiss-Prot)",STC1,,
+GO:0051384 response to glucocorticoid,"GO + descendants (QuickGO, human Swiss-Prot)",TAT,,
+GO:0051384 response to glucocorticoid,"GO + descendants (QuickGO, human Swiss-Prot)",TBX2,,
+GO:0051384 response to glucocorticoid,"GO + descendants (QuickGO, human Swiss-Prot)",TBX21,,
+GO:0051384 response to glucocorticoid,"GO + descendants (QuickGO, human Swiss-Prot)",TDO2,,
+GO:0051384 response to glucocorticoid,"GO + descendants (QuickGO, human Swiss-Prot)",TFAP4,,
+GO:0051384 response to glucocorticoid,"GO + descendants (QuickGO, human Swiss-Prot)",TGFB1,,
+GO:0051384 response to glucocorticoid,"GO + descendants (QuickGO, human Swiss-Prot)",TNF,,
+GO:0051384 response to glucocorticoid,"GO + descendants (QuickGO, human Swiss-Prot)",TRIM63,,
+GO:0051384 response to glucocorticoid,"GO + descendants (QuickGO, human Swiss-Prot)",UBE2L3,,
+GO:0051384 response to glucocorticoid,"GO + descendants (QuickGO, human Swiss-Prot)",UCN,,
+GO:0051384 response to glucocorticoid,"GO + descendants (QuickGO, human Swiss-Prot)",UCN3,,
+GO:0051384 response to glucocorticoid,"GO + descendants (QuickGO, human Swiss-Prot)",UCP2,,
+GO:0051384 response to glucocorticoid,"GO + descendants (QuickGO, human Swiss-Prot)",UCP3,,
+GO:0051384 response to glucocorticoid,"GO + descendants (QuickGO, human Swiss-Prot)",UGT1A1,,
+GO:0051384 response to glucocorticoid,"GO + descendants (QuickGO, human Swiss-Prot)",UGT1A10,,
+GO:0051384 response to glucocorticoid,"GO + descendants (QuickGO, human Swiss-Prot)",UGT1A3,,
+GO:0051384 response to glucocorticoid,"GO + descendants (QuickGO, human Swiss-Prot)",UGT1A4,,
+GO:0051384 response to glucocorticoid,"GO + descendants (QuickGO, human Swiss-Prot)",UGT1A5,,
+GO:0051384 response to glucocorticoid,"GO + descendants (QuickGO, human Swiss-Prot)",UGT1A6,,
+GO:0051384 response to glucocorticoid,"GO + descendants (QuickGO, human Swiss-Prot)",UGT1A7,,
+GO:0051384 response to glucocorticoid,"GO + descendants (QuickGO, human Swiss-Prot)",UGT1A8,,
+GO:0051384 response to glucocorticoid,"GO + descendants (QuickGO, human Swiss-Prot)",UGT1A9,,
+GO:0051384 response to glucocorticoid,"GO + descendants (QuickGO, human Swiss-Prot)",USP8,,
+GO:0051384 response to glucocorticoid,"GO + descendants (QuickGO, human Swiss-Prot)",WNT7B,,
+GO:0051384 response to glucocorticoid,"GO + descendants (QuickGO, human Swiss-Prot)",ZFP36,,
+GO:0051384 response to glucocorticoid,"GO + descendants (QuickGO, human Swiss-Prot)",ZFP36L1,,
+GO:0051384 response to glucocorticoid,"GO + descendants (QuickGO, human Swiss-Prot)",ZFP36L2,,
+GO:0051384 response to glucocorticoid,"GO + descendants (QuickGO, human Swiss-Prot)",ZNF764,,
+GO:0071384 cellular response to corticosteroid stimulus,"GO + descendants (QuickGO, human Swiss-Prot)",AIFM1,,
+GO:0071384 cellular response to corticosteroid stimulus,"GO + descendants (QuickGO, human Swiss-Prot)",AKR1C3,,
+GO:0071384 cellular response to corticosteroid stimulus,"GO + descendants (QuickGO, human Swiss-Prot)",ANXA1,,
+GO:0071384 cellular response to corticosteroid stimulus,"GO + descendants (QuickGO, human Swiss-Prot)",AQP1,,
+GO:0071384 cellular response to corticosteroid stimulus,"GO + descendants (QuickGO, human Swiss-Prot)",ASS1,,
+GO:0071384 cellular response to corticosteroid stimulus,"GO + descendants (QuickGO, human Swiss-Prot)",ATP5F1A,,
+GO:0071384 cellular response to corticosteroid stimulus,"GO + descendants (QuickGO, human Swiss-Prot)",AXIN2,,
+GO:0071384 cellular response to corticosteroid stimulus,"GO + descendants (QuickGO, human Swiss-Prot)",BCL2L11,,
+GO:0071384 cellular response to corticosteroid stimulus,"GO + descendants (QuickGO, human Swiss-Prot)",CASP9,,
+GO:0071384 cellular response to corticosteroid stimulus,"GO + descendants (QuickGO, human Swiss-Prot)",CFLAR,,
+GO:0071384 cellular response to corticosteroid stimulus,"GO + descendants (QuickGO, human Swiss-Prot)",EDN1,,
+GO:0071384 cellular response to corticosteroid stimulus,"GO + descendants (QuickGO, human Swiss-Prot)",ERRFI1,,
+GO:0071384 cellular response to corticosteroid stimulus,"GO + descendants (QuickGO, human Swiss-Prot)",FAM107A,,
+GO:0071384 cellular response to corticosteroid stimulus,"GO + descendants (QuickGO, human Swiss-Prot)",FECH,,
+GO:0071384 cellular response to corticosteroid stimulus,"GO + descendants (QuickGO, human Swiss-Prot)",FLT3,,
+GO:0071384 cellular response to corticosteroid stimulus,"GO + descendants (QuickGO, human Swiss-Prot)",FOXO3,,
+GO:0071384 cellular response to corticosteroid stimulus,"GO + descendants (QuickGO, human Swiss-Prot)",GPER1,,
+GO:0071384 cellular response to corticosteroid stimulus,"GO + descendants (QuickGO, human Swiss-Prot)",GSK3A,,
+GO:0071384 cellular response to corticosteroid stimulus,"GO + descendants (QuickGO, human Swiss-Prot)",GSK3B,,
+GO:0071384 cellular response to corticosteroid stimulus,"GO + descendants (QuickGO, human Swiss-Prot)",GSTP1,,
+GO:0071384 cellular response to corticosteroid stimulus,"GO + descendants (QuickGO, human Swiss-Prot)",HCN2,,
+GO:0071384 cellular response to corticosteroid stimulus,"GO + descendants (QuickGO, human Swiss-Prot)",HMGCS2,,
+GO:0071384 cellular response to corticosteroid stimulus,"GO + descendants (QuickGO, human Swiss-Prot)",HNRNPU,,
+GO:0071384 cellular response to corticosteroid stimulus,"GO + descendants (QuickGO, human Swiss-Prot)",ISL1,,
+GO:0071384 cellular response to corticosteroid stimulus,"GO + descendants (QuickGO, human Swiss-Prot)",KLF9,,
+GO:0071384 cellular response to corticosteroid stimulus,"GO + descendants (QuickGO, human Swiss-Prot)",MT-ND3,,
+GO:0071384 cellular response to corticosteroid stimulus,"GO + descendants (QuickGO, human Swiss-Prot)",NEUROD1,,
+GO:0071384 cellular response to corticosteroid stimulus,"GO + descendants (QuickGO, human Swiss-Prot)",NR3C1,,
+GO:0071384 cellular response to corticosteroid stimulus,"GO + descendants (QuickGO, human Swiss-Prot)",PCK1,,
+GO:0071384 cellular response to corticosteroid stimulus,"GO + descendants (QuickGO, human Swiss-Prot)",PCK2,,
+GO:0071384 cellular response to corticosteroid stimulus,"GO + descendants (QuickGO, human Swiss-Prot)",REST,,
+GO:0071384 cellular response to corticosteroid stimulus,"GO + descendants (QuickGO, human Swiss-Prot)",SCNN1A,,
+GO:0071384 cellular response to corticosteroid stimulus,"GO + descendants (QuickGO, human Swiss-Prot)",SCNN1B,,
+GO:0071384 cellular response to corticosteroid stimulus,"GO + descendants (QuickGO, human Swiss-Prot)",SCNN1D,,
+GO:0071384 cellular response to corticosteroid stimulus,"GO + descendants (QuickGO, human Swiss-Prot)",SCNN1G,,
+GO:0071384 cellular response to corticosteroid stimulus,"GO + descendants (QuickGO, human Swiss-Prot)",SERPINF1,,
+GO:0071384 cellular response to corticosteroid stimulus,"GO + descendants (QuickGO, human Swiss-Prot)",SRD5A1,,
+GO:0071384 cellular response to corticosteroid stimulus,"GO + descendants (QuickGO, human Swiss-Prot)",SSTR2,,
+GO:0071384 cellular response to corticosteroid stimulus,"GO + descendants (QuickGO, human Swiss-Prot)",SSTR4,,
+GO:0071384 cellular response to corticosteroid stimulus,"GO + descendants (QuickGO, human Swiss-Prot)",SSTR5,,
+GO:0071384 cellular response to corticosteroid stimulus,"GO + descendants (QuickGO, human Swiss-Prot)",STC1,,
+GO:0071384 cellular response to corticosteroid stimulus,"GO + descendants (QuickGO, human Swiss-Prot)",TBX2,,
+GO:0071384 cellular response to corticosteroid stimulus,"GO + descendants (QuickGO, human Swiss-Prot)",TFAP4,,
+GO:0071384 cellular response to corticosteroid stimulus,"GO + descendants (QuickGO, human Swiss-Prot)",TGFB1,,
+GO:0071384 cellular response to corticosteroid stimulus,"GO + descendants (QuickGO, human Swiss-Prot)",UBE2L3,,
+GO:0071384 cellular response to corticosteroid stimulus,"GO + descendants (QuickGO, human Swiss-Prot)",UGT1A1,,
+GO:0071384 cellular response to corticosteroid stimulus,"GO + descendants (QuickGO, human Swiss-Prot)",UGT1A10,,
+GO:0071384 cellular response to corticosteroid stimulus,"GO + descendants (QuickGO, human Swiss-Prot)",UGT1A3,,
+GO:0071384 cellular response to corticosteroid stimulus,"GO + descendants (QuickGO, human Swiss-Prot)",UGT1A4,,
+GO:0071384 cellular response to corticosteroid stimulus,"GO + descendants (QuickGO, human Swiss-Prot)",UGT1A5,,
+GO:0071384 cellular response to corticosteroid stimulus,"GO + descendants (QuickGO, human Swiss-Prot)",UGT1A6,,
+GO:0071384 cellular response to corticosteroid stimulus,"GO + descendants (QuickGO, human Swiss-Prot)",UGT1A7,,
+GO:0071384 cellular response to corticosteroid stimulus,"GO + descendants (QuickGO, human Swiss-Prot)",UGT1A8,,
+GO:0071384 cellular response to corticosteroid stimulus,"GO + descendants (QuickGO, human Swiss-Prot)",UGT1A9,,
+GO:0071384 cellular response to corticosteroid stimulus,"GO + descendants (QuickGO, human Swiss-Prot)",USP8,,
+GO:0071384 cellular response to corticosteroid stimulus,"GO + descendants (QuickGO, human Swiss-Prot)",ZFP36,,
+GO:0071384 cellular response to corticosteroid stimulus,"GO + descendants (QuickGO, human Swiss-Prot)",ZFP36L1,,
+GO:0071384 cellular response to corticosteroid stimulus,"GO + descendants (QuickGO, human Swiss-Prot)",ZFP36L2,,
+GO:0071384 cellular response to corticosteroid stimulus,"GO + descendants (QuickGO, human Swiss-Prot)",ZNF764,,
+GO:0071385 cellular response to glucocorticoid stimulus,"GO + descendants (QuickGO, human Swiss-Prot)",ANXA1,,
+GO:0071385 cellular response to glucocorticoid stimulus,"GO + descendants (QuickGO, human Swiss-Prot)",AQP1,,
+GO:0071385 cellular response to glucocorticoid stimulus,"GO + descendants (QuickGO, human Swiss-Prot)",ASS1,,
+GO:0071385 cellular response to glucocorticoid stimulus,"GO + descendants (QuickGO, human Swiss-Prot)",ATP5F1A,,
+GO:0071385 cellular response to glucocorticoid stimulus,"GO + descendants (QuickGO, human Swiss-Prot)",AXIN2,,
+GO:0071385 cellular response to glucocorticoid stimulus,"GO + descendants (QuickGO, human Swiss-Prot)",BCL2L11,,
+GO:0071385 cellular response to glucocorticoid stimulus,"GO + descendants (QuickGO, human Swiss-Prot)",CASP9,,
+GO:0071385 cellular response to glucocorticoid stimulus,"GO + descendants (QuickGO, human Swiss-Prot)",CFLAR,,
+GO:0071385 cellular response to glucocorticoid stimulus,"GO + descendants (QuickGO, human Swiss-Prot)",EDN1,,
+GO:0071385 cellular response to glucocorticoid stimulus,"GO + descendants (QuickGO, human Swiss-Prot)",ERRFI1,,
+GO:0071385 cellular response to glucocorticoid stimulus,"GO + descendants (QuickGO, human Swiss-Prot)",FAM107A,,
+GO:0071385 cellular response to glucocorticoid stimulus,"GO + descendants (QuickGO, human Swiss-Prot)",FECH,,
+GO:0071385 cellular response to glucocorticoid stimulus,"GO + descendants (QuickGO, human Swiss-Prot)",FLT3,,
+GO:0071385 cellular response to glucocorticoid stimulus,"GO + descendants (QuickGO, human Swiss-Prot)",FOXO3,,
+GO:0071385 cellular response to glucocorticoid stimulus,"GO + descendants (QuickGO, human Swiss-Prot)",GSK3A,,
+GO:0071385 cellular response to glucocorticoid stimulus,"GO + descendants (QuickGO, human Swiss-Prot)",GSK3B,,
+GO:0071385 cellular response to glucocorticoid stimulus,"GO + descendants (QuickGO, human Swiss-Prot)",GSTP1,,
+GO:0071385 cellular response to glucocorticoid stimulus,"GO + descendants (QuickGO, human Swiss-Prot)",HMGCS2,,
+GO:0071385 cellular response to glucocorticoid stimulus,"GO + descendants (QuickGO, human Swiss-Prot)",HNRNPU,,
+GO:0071385 cellular response to glucocorticoid stimulus,"GO + descendants (QuickGO, human Swiss-Prot)",ISL1,,
+GO:0071385 cellular response to glucocorticoid stimulus,"GO + descendants (QuickGO, human Swiss-Prot)",KLF9,,
+GO:0071385 cellular response to glucocorticoid stimulus,"GO + descendants (QuickGO, human Swiss-Prot)",MT-ND3,,
+GO:0071385 cellular response to glucocorticoid stimulus,"GO + descendants (QuickGO, human Swiss-Prot)",NEUROD1,,
+GO:0071385 cellular response to glucocorticoid stimulus,"GO + descendants (QuickGO, human Swiss-Prot)",NR3C1,,
+GO:0071385 cellular response to glucocorticoid stimulus,"GO + descendants (QuickGO, human Swiss-Prot)",PCK1,,
+GO:0071385 cellular response to glucocorticoid stimulus,"GO + descendants (QuickGO, human Swiss-Prot)",PCK2,,
+GO:0071385 cellular response to glucocorticoid stimulus,"GO + descendants (QuickGO, human Swiss-Prot)",REST,,
+GO:0071385 cellular response to glucocorticoid stimulus,"GO + descendants (QuickGO, human Swiss-Prot)",SERPINF1,,
+GO:0071385 cellular response to glucocorticoid stimulus,"GO + descendants (QuickGO, human Swiss-Prot)",SRD5A1,,
+GO:0071385 cellular response to glucocorticoid stimulus,"GO + descendants (QuickGO, human Swiss-Prot)",SSTR2,,
+GO:0071385 cellular response to glucocorticoid stimulus,"GO + descendants (QuickGO, human Swiss-Prot)",SSTR4,,
+GO:0071385 cellular response to glucocorticoid stimulus,"GO + descendants (QuickGO, human Swiss-Prot)",SSTR5,,
+GO:0071385 cellular response to glucocorticoid stimulus,"GO + descendants (QuickGO, human Swiss-Prot)",STC1,,
+GO:0071385 cellular response to glucocorticoid stimulus,"GO + descendants (QuickGO, human Swiss-Prot)",TBX2,,
+GO:0071385 cellular response to glucocorticoid stimulus,"GO + descendants (QuickGO, human Swiss-Prot)",TFAP4,,
+GO:0071385 cellular response to glucocorticoid stimulus,"GO + descendants (QuickGO, human Swiss-Prot)",TGFB1,,
+GO:0071385 cellular response to glucocorticoid stimulus,"GO + descendants (QuickGO, human Swiss-Prot)",UBE2L3,,
+GO:0071385 cellular response to glucocorticoid stimulus,"GO + descendants (QuickGO, human Swiss-Prot)",UGT1A1,,
+GO:0071385 cellular response to glucocorticoid stimulus,"GO + descendants (QuickGO, human Swiss-Prot)",UGT1A10,,
+GO:0071385 cellular response to glucocorticoid stimulus,"GO + descendants (QuickGO, human Swiss-Prot)",UGT1A3,,
+GO:0071385 cellular response to glucocorticoid stimulus,"GO + descendants (QuickGO, human Swiss-Prot)",UGT1A4,,
+GO:0071385 cellular response to glucocorticoid stimulus,"GO + descendants (QuickGO, human Swiss-Prot)",UGT1A5,,
+GO:0071385 cellular response to glucocorticoid stimulus,"GO + descendants (QuickGO, human Swiss-Prot)",UGT1A6,,
+GO:0071385 cellular response to glucocorticoid stimulus,"GO + descendants (QuickGO, human Swiss-Prot)",UGT1A7,,
+GO:0071385 cellular response to glucocorticoid stimulus,"GO + descendants (QuickGO, human Swiss-Prot)",UGT1A8,,
+GO:0071385 cellular response to glucocorticoid stimulus,"GO + descendants (QuickGO, human Swiss-Prot)",UGT1A9,,
+GO:0071385 cellular response to glucocorticoid stimulus,"GO + descendants (QuickGO, human Swiss-Prot)",USP8,,
+GO:0071385 cellular response to glucocorticoid stimulus,"GO + descendants (QuickGO, human Swiss-Prot)",ZFP36,,
+GO:0071385 cellular response to glucocorticoid stimulus,"GO + descendants (QuickGO, human Swiss-Prot)",ZFP36L1,,
+GO:0071385 cellular response to glucocorticoid stimulus,"GO + descendants (QuickGO, human Swiss-Prot)",ZFP36L2,,
+GO:0071385 cellular response to glucocorticoid stimulus,"GO + descendants (QuickGO, human Swiss-Prot)",ZNF764,,
+core stress Astro up,"Core_stress_genes (mouse PFC, WT stress vs naive)",FKBP5,Fkbp5,4.970032447974967
+core stress Astro down,"Core_stress_genes (mouse PFC, WT stress vs naive)",PTN,Ptn,-1.158209792282427
+core stress Astro up,"Core_stress_genes (mouse PFC, WT stress vs naive)",GALNT18,Galnt18,1.6039362270873976
+core stress Astro down,"Core_stress_genes (mouse PFC, WT stress vs naive)",GRM3,Grm3,-1.2697032837619475
+core stress Astro up,"Core_stress_genes (mouse PFC, WT stress vs naive)",PTPRJ,Ptprj,1.754373268144712
+core stress Astro down,"Core_stress_genes (mouse PFC, WT stress vs naive)",TSPAN7,Tspan7,-0.8197722639507707
+core stress Astro down,"Core_stress_genes (mouse PFC, WT stress vs naive)",RORB,Rorb,-0.7908154104406255
+core stress Astro up,"Core_stress_genes (mouse PFC, WT stress vs naive)",WNK2,Wnk2,0.9250933005475424
+core stress Astro up,"Core_stress_genes (mouse PFC, WT stress vs naive)",PLEKHG1,Plekhg1,1.020367460169875
+core stress Astro up,"Core_stress_genes (mouse PFC, WT stress vs naive)",OTUD7A,Otud7a,1.0077609340593598
+core stress Astro down,"Core_stress_genes (mouse PFC, WT stress vs naive)",RGS20,Rgs20,-0.9624253230001315
+core stress Astro down,"Core_stress_genes (mouse PFC, WT stress vs naive)",FAM13C,Fam13c,-1.197853586258268
+core stress Astro up,"Core_stress_genes (mouse PFC, WT stress vs naive)",ZBTB16,Zbtb16,2.6188623178441417
+core stress Astro up,"Core_stress_genes (mouse PFC, WT stress vs naive)",PRKCA,Prkca,1.111096184224338
+core stress Astro down,"Core_stress_genes (mouse PFC, WT stress vs naive)",TNFRSF19,Tnfrsf19,-1.1462078257423427
+core stress Astro up,"Core_stress_genes (mouse PFC, WT stress vs naive)",ADAMTS20,Adamts20,2.710631547557106
+core stress Astro up,"Core_stress_genes (mouse PFC, WT stress vs naive)",SLC24A4,Slc24a4,2.459420103720516
+core stress Astro up,"Core_stress_genes (mouse PFC, WT stress vs naive)",CAPN2,Capn2,0.8452476963880378
+core stress Astro up,"Core_stress_genes (mouse PFC, WT stress vs naive)",DLG5,Dlg5,1.0089232174356724
+core stress Astro up,"Core_stress_genes (mouse PFC, WT stress vs naive)",PITPNM2,Pitpnm2,1.0540976885822904
+core stress Astro up,"Core_stress_genes (mouse PFC, WT stress vs naive)",KCND3,Kcnd3,1.1920184694328868
+core stress Astro down,"Core_stress_genes (mouse PFC, WT stress vs naive)",ZNF608,Zfp608,-0.8995063717505134
+core stress Astro down,"Core_stress_genes (mouse PFC, WT stress vs naive)",ADCY2,Adcy2,-0.7301749112837088
+core stress Astro down,"Core_stress_genes (mouse PFC, WT stress vs naive)",TLE4,Tle4,-0.9497128471825338
+core stress Astro up,"Core_stress_genes (mouse PFC, WT stress vs naive)",KLHL2,Klhl2,1.531142284210095
+core stress Astro up,"Core_stress_genes (mouse PFC, WT stress vs naive)",HACD2,Hacd2,1.1754127988236394
+core stress Astro up,"Core_stress_genes (mouse PFC, WT stress vs naive)",SPIRE1,Spire1,0.7690856587571555
+core stress Astro up,"Core_stress_genes (mouse PFC, WT stress vs naive)",CCDC85A,Ccdc85a,0.9808860695725098
+core stress Astro down,"Core_stress_genes (mouse PFC, WT stress vs naive)",ADD3,Add3,-0.6260299707143443
+core stress Astro down,"Core_stress_genes (mouse PFC, WT stress vs naive)",STON2,Ston2,-0.8543582970585553
+core stress Astro up,"Core_stress_genes (mouse PFC, WT stress vs naive)",RHOU,Rhou,1.989704077189744
+core stress Astro up,"Core_stress_genes (mouse PFC, WT stress vs naive)",DZIP1L,Dzip1l,1.2694996959175915
+core stress Astro down,"Core_stress_genes (mouse PFC, WT stress vs naive)",B3GALT1,B3galt1,-0.47894257076499924
+core stress Astro up,"Core_stress_genes (mouse PFC, WT stress vs naive)",BCL2L1,Bcl2l1,1.4417078369830354
+core stress Astro down,"Core_stress_genes (mouse PFC, WT stress vs naive)",UGP2,Ugp2,-0.9618304023066323
+core stress Astro down,"Core_stress_genes (mouse PFC, WT stress vs naive)",GPM6B,Gpm6b,-0.524165895915915
+core stress Astro down,"Core_stress_genes (mouse PFC, WT stress vs naive)",PLPP3,Plpp3,-0.703791988674384
+core stress Astro down,"Core_stress_genes (mouse PFC, WT stress vs naive)",CSGALNACT1,Csgalnact1,-0.6593492840386315
+core stress Astro up,"Core_stress_genes (mouse PFC, WT stress vs naive)",HIF3A,Hif3a,2.1530353254753467
+core stress Astro up,"Core_stress_genes (mouse PFC, WT stress vs naive)",ACOT11,Acot11,1.119508920616155
+core stress Astro up,"Core_stress_genes (mouse PFC, WT stress vs naive)",PROM1,Prom1,2.089667635387437
+core stress Astro down,"Core_stress_genes (mouse PFC, WT stress vs naive)",PALLD,Palld,-0.8809441542612981
+core stress Astro up,"Core_stress_genes (mouse PFC, WT stress vs naive)",RECK,Reck,1.1825558424095255
+core stress Astro up,"Core_stress_genes (mouse PFC, WT stress vs naive)",AFF1,Aff1,0.8969683486211552
+core stress Astro down,"Core_stress_genes (mouse PFC, WT stress vs naive)",SFXN5,Sfxn5,-0.6681276913159737
+core stress Astro up,"Core_stress_genes (mouse PFC, WT stress vs naive)",AZIN1,Azin1,1.744273762186959
+core stress Astro up,"Core_stress_genes (mouse PFC, WT stress vs naive)",RAPGEF3,Rapgef3,0.8194694562578015
+core stress Astro up,"Core_stress_genes (mouse PFC, WT stress vs naive)",PLA2G3,Pla2g3,2.101312891756029
+core stress Astro up,"Core_stress_genes (mouse PFC, WT stress vs naive)",MAST4,Mast4,0.6284778634275043
+core stress Astro up,"Core_stress_genes (mouse PFC, WT stress vs naive)",MAPK4,Mapk4,0.8994687115481779
+core stress Astro up,"Core_stress_genes (mouse PFC, WT stress vs naive)",TP53BP2,Trp53bp2,0.8584218699668095
+core stress Astro up,"Core_stress_genes (mouse PFC, WT stress vs naive)",KLF13,Klf13,1.6605915196552108
+core stress Astro up,"Core_stress_genes (mouse PFC, WT stress vs naive)",NFKBIA,Nfkbia,1.9069715656802102
+core stress Astro up,"Core_stress_genes (mouse PFC, WT stress vs naive)",ASIC2,Asic2,1.0092484540790214
+core stress Astro up,"Core_stress_genes (mouse PFC, WT stress vs naive)",PRKD1,Prkd1,0.5598000789782192
+core stress Astro up,"Core_stress_genes (mouse PFC, WT stress vs naive)",KIAA0930,5031439G07Rik,1.5583714950075263
+core stress Astro up,"Core_stress_genes (mouse PFC, WT stress vs naive)",PLCE1,Plce1,0.926217783132701
+core stress Astro up,"Core_stress_genes (mouse PFC, WT stress vs naive)",MAP2K6,Map2k6,0.8176292200197726
+core stress Astro down,"Core_stress_genes (mouse PFC, WT stress vs naive)",NIM1K,Nim1k,-0.9277516727963815
+core stress Astro up,"Core_stress_genes (mouse PFC, WT stress vs naive)",NRROS,Nrros,2.609593952577879
+core stress Astro down,"Core_stress_genes (mouse PFC, WT stress vs naive)",PRRX1,Prrx1,-0.7800869475079706
+core stress Astro up,"Core_stress_genes (mouse PFC, WT stress vs naive)",ENAH,Enah,0.5477773961371311
+core stress Astro up,"Core_stress_genes (mouse PFC, WT stress vs naive)",SLC10A7,Slc10a7,1.1487435340763044
+core stress Astro down,"Core_stress_genes (mouse PFC, WT stress vs naive)",SRGAP3,Srgap3,-0.6336706496564983
+core stress Astro down,"Core_stress_genes (mouse PFC, WT stress vs naive)",ITGA6,Itga6,-0.843213124850952
+core stress Astro up,"Core_stress_genes (mouse PFC, WT stress vs naive)",MRTFB,Mrtfb,1.057335209098211
+core stress Astro down,"Core_stress_genes (mouse PFC, WT stress vs naive)",POU2F1,Pou2f1,-0.728890937019727
+core stress Astro up,"Core_stress_genes (mouse PFC, WT stress vs naive)",HEPH,Heph,1.971050881997852
+core stress Astro down,"Core_stress_genes (mouse PFC, WT stress vs naive)",TRIB2,Trib2,-1.384940013192564
+core stress Astro up,"Core_stress_genes (mouse PFC, WT stress vs naive)",NXN,Nxn,1.169916632996003
+core stress Astro up,"Core_stress_genes (mouse PFC, WT stress vs naive)",TNS1,Tns1,1.0837056781088334
+core stress Astro up,"Core_stress_genes (mouse PFC, WT stress vs naive)",MAP7D2,Map7d2,1.0999726980805415
+core stress Astro up,"Core_stress_genes (mouse PFC, WT stress vs naive)",KLF9,Klf9,0.7829734543572553
+core stress Astro up,"Core_stress_genes (mouse PFC, WT stress vs naive)",SLC39A14,Slc39a14,1.349220909423213
+core stress Astro up,"Core_stress_genes (mouse PFC, WT stress vs naive)",KCNG2,Kcng2,2.6510275523960036
+core stress Astro up,"Core_stress_genes (mouse PFC, WT stress vs naive)",CCND3,Ccnd3,2.086253356359297
+core stress Astro up,"Core_stress_genes (mouse PFC, WT stress vs naive)",SBF2,Sbf2,0.5786981708636527
+core stress Astro down,"Core_stress_genes (mouse PFC, WT stress vs naive)",SLC22A23,Slc22a23,-0.9611187082561217
+core stress Astro down,"Core_stress_genes (mouse PFC, WT stress vs naive)",LGR4,Lgr4,-1.128581990221673
+core stress Astro down,"Core_stress_genes (mouse PFC, WT stress vs naive)",MFAP3L,Mfap3l,-0.7490485514617041
+core stress Astro down,"Core_stress_genes (mouse PFC, WT stress vs naive)",CPEB4,Cpeb4,-0.7617758470839651
+core stress Astro up,"Core_stress_genes (mouse PFC, WT stress vs naive)",LRRC8C,Lrrc8c,1.6343082066104677
+core stress Astro up,"Core_stress_genes (mouse PFC, WT stress vs naive)",MXD4,Mxd4,1.206112763544672
+core stress Astro down,"Core_stress_genes (mouse PFC, WT stress vs naive)",GFRA1,Gfra1,-1.0234576965329123
+core stress Astro down,"Core_stress_genes (mouse PFC, WT stress vs naive)",NKD1,Nkd1,-1.5077882400526366
+core stress Astro down,"Core_stress_genes (mouse PFC, WT stress vs naive)",TENM3,Tenm3,-0.530362511987942
+core stress Astro up,"Core_stress_genes (mouse PFC, WT stress vs naive)",GPT2,Gpt2,1.3451110369342283
+core stress Astro up,"Core_stress_genes (mouse PFC, WT stress vs naive)",SVIL,Svil,1.0823669430882712
+core stress Astro down,"Core_stress_genes (mouse PFC, WT stress vs naive)",WNT7A,Wnt7a,-1.5807449977807193
+core stress Astro down,"Core_stress_genes (mouse PFC, WT stress vs naive)",GLDC,Gldc,-0.7024699095751259
+core stress Astro down,"Core_stress_genes (mouse PFC, WT stress vs naive)",AKT2,Akt2,-0.9148676924664269
+core stress Astro up,"Core_stress_genes (mouse PFC, WT stress vs naive)",CHKA,Chka,0.632037238588073
+core stress Astro down,"Core_stress_genes (mouse PFC, WT stress vs naive)",PTCH1,Ptch1,-0.7100150598246528
+core stress Astro down,"Core_stress_genes (mouse PFC, WT stress vs naive)",MEIS2,Meis2,-0.4848945754109839
+core stress Astro up,"Core_stress_genes (mouse PFC, WT stress vs naive)",PRODH,Prodh,0.7064799178628598
+core stress Astro down,"Core_stress_genes (mouse PFC, WT stress vs naive)",NRCAM,Nrcam,-0.4774675760178184
+core stress Astro down,"Core_stress_genes (mouse PFC, WT stress vs naive)",GNAO1,Gnao1,-0.4811358746293637
+core stress Astro up,"Core_stress_genes (mouse PFC, WT stress vs naive)",SPSB1,Spsb1,2.3638339921580815
+core stress Astro down,"Core_stress_genes (mouse PFC, WT stress vs naive)",LAMA3,Lama3,-0.9780503180473545
+core stress Astro up,"Core_stress_genes (mouse PFC, WT stress vs naive)",HIP1,Hip1,0.5221078320295056
+core stress Astro up,"Core_stress_genes (mouse PFC, WT stress vs naive)",ETNPPL,Etnppl,1.8669961371815202
+core stress Astro down,"Core_stress_genes (mouse PFC, WT stress vs naive)",GABBR1,Gabbr1,-0.6546870310461004
+core stress Astro up,"Core_stress_genes (mouse PFC, WT stress vs naive)",CDH19,Cdh19,0.6649949796121231
+core stress Astro up,"Core_stress_genes (mouse PFC, WT stress vs naive)",MFSD2A,Mfsd2a,1.7933581521033932
+core stress Astro up,"Core_stress_genes (mouse PFC, WT stress vs naive)",NPAS2,Npas2,0.8289759806913852
+core stress Astro down,"Core_stress_genes (mouse PFC, WT stress vs naive)",PTAR1,Ptar1,-0.6487245984913105
+core stress Astro up,"Core_stress_genes (mouse PFC, WT stress vs naive)",PLIN4,Plin4,1.8157316963243915
+core stress Astro down,"Core_stress_genes (mouse PFC, WT stress vs naive)",EPHB1,Ephb1,-0.8270473063686871
+core stress Astro up,"Core_stress_genes (mouse PFC, WT stress vs naive)",MAP3K6,Map3k6,1.5767662948255663
+core stress Astro up,"Core_stress_genes (mouse PFC, WT stress vs naive)",LRRC58,Lrrc58,0.7551270465505395
+core stress Astro down,"Core_stress_genes (mouse PFC, WT stress vs naive)",NPAS3,Npas3,-0.34451947968452856
+core stress Astro down,"Core_stress_genes (mouse PFC, WT stress vs naive)",SLC7A11,Slc7a11,-0.6184180808676537
+core stress Astro down,"Core_stress_genes (mouse PFC, WT stress vs naive)",ZEB2,Zeb2,-0.5102682078543544
+core stress Astro down,"Core_stress_genes (mouse PFC, WT stress vs naive)",LRP4,Lrp4,-0.6334813935566579
+core stress Astro up,"Core_stress_genes (mouse PFC, WT stress vs naive)",PDE10A,Pde10a,1.6930494177549589
+core stress Astro up,"Core_stress_genes (mouse PFC, WT stress vs naive)",OCRL,Ocrl,0.6354143620052436
+core stress Astro down,"Core_stress_genes (mouse PFC, WT stress vs naive)",APBA2,Apba2,-0.5402106886684397
+core stress Astro down,"Core_stress_genes (mouse PFC, WT stress vs naive)",SDC2,Sdc2,-0.6387551343771337
+core stress Astro down,"Core_stress_genes (mouse PFC, WT stress vs naive)",MYO6,Myo6,-0.36264667064751244
+core stress Astro up,"Core_stress_genes (mouse PFC, WT stress vs naive)",AK3,Ak3,0.9171528140483975
+core stress Astro up,"Core_stress_genes (mouse PFC, WT stress vs naive)",RIN2,Rin2,1.1751531663656267
+core stress Astro up,"Core_stress_genes (mouse PFC, WT stress vs naive)",SDC4,Sdc4,0.7371037095488052
+core stress Astro up,"Core_stress_genes (mouse PFC, WT stress vs naive)",LRRC8A,Lrrc8a,1.0476804872129988
+core stress Astro down,"Core_stress_genes (mouse PFC, WT stress vs naive)",SLC38A3,Slc38a3,-0.7466289927675782
+core stress Astro down,"Core_stress_genes (mouse PFC, WT stress vs naive)",PPP2R2B,Ppp2r2b,-0.441781541763798
+core stress Astro up,"Core_stress_genes (mouse PFC, WT stress vs naive)",PEPD,Pepd,0.7847248519299588
+core stress Astro up,"Core_stress_genes (mouse PFC, WT stress vs naive)",ACAP2,Acap2,0.5057315404081966
+core stress Astro up,"Core_stress_genes (mouse PFC, WT stress vs naive)",TFCP2L1,Tfcp2l1,0.7494787351550101
+core stress Astro up,"Core_stress_genes (mouse PFC, WT stress vs naive)",PLCL2,Plcl2,0.7527415022844752
+core stress Astro down,"Core_stress_genes (mouse PFC, WT stress vs naive)",FAM222B,Fam222b,-0.6716823936326612
+core stress Astro up,"Core_stress_genes (mouse PFC, WT stress vs naive)",OGDHL,Ogdhl,1.100421056043955
+core stress Astro up,"Core_stress_genes (mouse PFC, WT stress vs naive)",MEGF9,Megf9,0.8759750770392889
+core stress Astro up,"Core_stress_genes (mouse PFC, WT stress vs naive)",MTHFD2,Mthfd2,1.944788951489187
+core stress Astro up,"Core_stress_genes (mouse PFC, WT stress vs naive)",EFHC1,Efhc1,1.6402288348257215
+core stress Astro up,"Core_stress_genes (mouse PFC, WT stress vs naive)",GJB6,Gjb6,0.8147589322483183
+core stress Astro up,"Core_stress_genes (mouse PFC, WT stress vs naive)",PIK3C2A,Pik3c2a,0.6246792607828079
+core stress ExN down,"Core_stress_genes (mouse PFC, WT stress vs naive)",NUMB,Numb,-0.44143006380571626
+core stress ExN up,"Core_stress_genes (mouse PFC, WT stress vs naive)",SLC4A10,Slc4a10,0.30133429347220964
+core stress ExN up,"Core_stress_genes (mouse PFC, WT stress vs naive)",PPM1E,Ppm1e,0.3577592474572546
+core stress ExN down,"Core_stress_genes (mouse PFC, WT stress vs naive)",RAI1,Rai1,-0.5003533111114484
+core stress ExN up,"Core_stress_genes (mouse PFC, WT stress vs naive)",SYN3,Syn3,0.6523214563478352
+core stress ExN up,"Core_stress_genes (mouse PFC, WT stress vs naive)",WIPF3,Wipf3,1.0999939887904695
+core stress ExN down,"Core_stress_genes (mouse PFC, WT stress vs naive)",MAP6,Map6,-0.49908681895780815
+core stress ExN up,"Core_stress_genes (mouse PFC, WT stress vs naive)",RPS6KA5,Rps6ka5,0.7672653456429828
+core stress ExN down,"Core_stress_genes (mouse PFC, WT stress vs naive)",CNIH3,Cnih3,-0.7249154445376906
+core stress ExN down,"Core_stress_genes (mouse PFC, WT stress vs naive)",HIVEP1,Hivep1,-0.6752597572903938
+core stress ExN up,"Core_stress_genes (mouse PFC, WT stress vs naive)",LYST,Lyst,0.5896866328823738
+core stress ExN down,"Core_stress_genes (mouse PFC, WT stress vs naive)",CAP2,Cap2,-0.4392294543235147
+core stress ExN down,"Core_stress_genes (mouse PFC, WT stress vs naive)",SH3RF1,Sh3rf1,-0.5489547604141849
+core stress ExN down,"Core_stress_genes (mouse PFC, WT stress vs naive)",ACVR1,Acvr1,-0.42753740746374547
+core stress ExN down,"Core_stress_genes (mouse PFC, WT stress vs naive)",UNC13A,Unc13a,-0.3351486764278926
+core stress ExN up,"Core_stress_genes (mouse PFC, WT stress vs naive)",FKBP5,Fkbp5,1.3150129738102723
+core stress ExN down,"Core_stress_genes (mouse PFC, WT stress vs naive)",WWC1,Wwc1,-0.676764155841511
+core stress ExN up,"Core_stress_genes (mouse PFC, WT stress vs naive)",ACAP2,Acap2,0.33928878772869986
+core stress ExN up,"Core_stress_genes (mouse PFC, WT stress vs naive)",FRYL,Fryl,0.33658933890142695
+core stress ExN down,"Core_stress_genes (mouse PFC, WT stress vs naive)",P4HA1,P4ha1,-0.5903754187982919
+core stress ExN down,"Core_stress_genes (mouse PFC, WT stress vs naive)",DMTN,Dmtn,-0.4413645786161171
+core stress ExN down,"Core_stress_genes (mouse PFC, WT stress vs naive)",NMT2,Nmt2,-0.37711939336298017
+core stress ExN up,"Core_stress_genes (mouse PFC, WT stress vs naive)",STK3,Stk3,0.40141993337930204
+core stress ExN down,"Core_stress_genes (mouse PFC, WT stress vs naive)",OLFM2,Olfm2,-0.5202684055316074
+core stress ExN down,"Core_stress_genes (mouse PFC, WT stress vs naive)",NEURL1,Neurl1a,-0.5462738261721751
+core stress ExN down,"Core_stress_genes (mouse PFC, WT stress vs naive)",NR3C1,Nr3c1,-0.5065830565400276
+core stress ExN down,"Core_stress_genes (mouse PFC, WT stress vs naive)",R3HDM2,R3hdm2,-0.32441775230484193
+core stress ExN down,"Core_stress_genes (mouse PFC, WT stress vs naive)",ACOT7,Acot7,-0.5807406581796528
+core stress ExN down,"Core_stress_genes (mouse PFC, WT stress vs naive)",FAM124A,Fam124a,-0.48454064320968504
+core stress ExN down,"Core_stress_genes (mouse PFC, WT stress vs naive)",NETO2,Neto2,-0.4560802961239776
+core stress ExN down,"Core_stress_genes (mouse PFC, WT stress vs naive)",ZCCHC2,Zcchc2,-0.5467078124973699
+core stress ExN up,"Core_stress_genes (mouse PFC, WT stress vs naive)",PDZD2,Pdzd2,0.4979220491426841
+core stress ExN down,"Core_stress_genes (mouse PFC, WT stress vs naive)",GRM4,Grm4,-0.5763135816944466
+core stress ExN down,"Core_stress_genes (mouse PFC, WT stress vs naive)",RAPH1,Raph1,-0.2943961603573646
+core stress ExN down,"Core_stress_genes (mouse PFC, WT stress vs naive)",CLSTN1,Clstn1,-0.22573235533053593
+core stress ExN down,"Core_stress_genes (mouse PFC, WT stress vs naive)",MTCL1,Mtcl1,-0.33212718393397056
+core stress ExN down,"Core_stress_genes (mouse PFC, WT stress vs naive)",PKIG,Pkig,-0.39564868025819266
+core stress ExN down,"Core_stress_genes (mouse PFC, WT stress vs naive)",ATXN2,Atxn2,-0.2459811181953846
+core stress ExN down,"Core_stress_genes (mouse PFC, WT stress vs naive)",LASP1,Lasp1,-0.5794956301541256
+core stress ExN down,"Core_stress_genes (mouse PFC, WT stress vs naive)",CACNG3,Cacng3,-0.44372615607706645
+core stress ExN down,"Core_stress_genes (mouse PFC, WT stress vs naive)",ASAP1,Asap1,-0.3371378117894763
+core stress ExN up,"Core_stress_genes (mouse PFC, WT stress vs naive)",TRABD2B,Trabd2b,0.651497346563648
+core stress InN down,"Core_stress_genes (mouse PFC, WT stress vs naive)",NR3C1,Nr3c1,-0.6401400761111696
+core stress InN up,"Core_stress_genes (mouse PFC, WT stress vs naive)",FKBP5,Fkbp5,1.1212931332938827
+core stress InN down,"Core_stress_genes (mouse PFC, WT stress vs naive)",TRA2A,Tra2a,-0.4094312568718954
+core stress InN down,"Core_stress_genes (mouse PFC, WT stress vs naive)",LRCH3,Lrch3,-0.2973710305528161
+core stress InN down,"Core_stress_genes (mouse PFC, WT stress vs naive)",ACOT7,Acot7,-0.48008984848827674
+core stress InN down,"Core_stress_genes (mouse PFC, WT stress vs naive)",PKNOX2,Pknox2,-0.33319851378671483
+core stress InN down,"Core_stress_genes (mouse PFC, WT stress vs naive)",ZEB2,Zeb2,-0.2533858343668529
+core stress InN up,"Core_stress_genes (mouse PFC, WT stress vs naive)",PTK2B,Ptk2b,0.7327875544755865
+core stress MG up,"Core_stress_genes (mouse PFC, WT stress vs naive)",FKBP5,Fkbp5,2.822121400023464
+core stress MG up,"Core_stress_genes (mouse PFC, WT stress vs naive)",DST,Dst,0.7438715853702553
+core stress MG up,"Core_stress_genes (mouse PFC, WT stress vs naive)",CCND3,Ccnd3,1.2481946049576753
+core stress MG up,"Core_stress_genes (mouse PFC, WT stress vs naive)",RBM26,Rbm26,0.8755416765138464
+core stress MG up,"Core_stress_genes (mouse PFC, WT stress vs naive)",MSI2,Msi2,0.697714967532824
+core stress MG up,"Core_stress_genes (mouse PFC, WT stress vs naive)",NUAK2,Nuak2,1.5798421209823537
+core stress MG up,"Core_stress_genes (mouse PFC, WT stress vs naive)",MLXIP,Mlxip,0.9928657304766039
+core stress Oligo up,"Core_stress_genes (mouse PFC, WT stress vs naive)",ZBTB16,Zbtb16,3.0247520108641077
+core stress Oligo up,"Core_stress_genes (mouse PFC, WT stress vs naive)",HTRA1,Htra1,1.7899484513808166
+core stress Oligo up,"Core_stress_genes (mouse PFC, WT stress vs naive)",RCAN2,Rcan2,1.3724636290255403
+core stress Oligo up,"Core_stress_genes (mouse PFC, WT stress vs naive)",FKBP5,Fkbp5,2.3901798878889107
+core stress Oligo up,"Core_stress_genes (mouse PFC, WT stress vs naive)",ELMO1,Elmo1,0.8529796780585034
+core stress Oligo up,"Core_stress_genes (mouse PFC, WT stress vs naive)",HIF3A,Hif3a,2.7783370928249114
+core stress Oligo up,"Core_stress_genes (mouse PFC, WT stress vs naive)",GLI2,Gli2,2.2220129701275066
+core stress Oligo up,"Core_stress_genes (mouse PFC, WT stress vs naive)",SLC6A1,Slc6a1,1.3404172003490655
+core stress Oligo up,"Core_stress_genes (mouse PFC, WT stress vs naive)",RAB31,Rab31,0.9129505877839439
+core stress Oligo up,"Core_stress_genes (mouse PFC, WT stress vs naive)",TBC1D5,Tbc1d5,0.5770392646600468
+core stress Oligo up,"Core_stress_genes (mouse PFC, WT stress vs naive)",SLCO3A1,Slco3a1,0.9972587439059708
+core stress Oligo up,"Core_stress_genes (mouse PFC, WT stress vs naive)",MAP7D2,Map7d2,1.1825312118206481
+core stress Oligo up,"Core_stress_genes (mouse PFC, WT stress vs naive)",ITGAD,Itgad,2.052330468700119
+core stress Oligo up,"Core_stress_genes (mouse PFC, WT stress vs naive)",RHOJ,Rhoj,2.070086324906726
+core stress Oligo up,"Core_stress_genes (mouse PFC, WT stress vs naive)",ADA,Ada,1.5124626150983842
+core stress Oligo up,"Core_stress_genes (mouse PFC, WT stress vs naive)",ARHGAP21,Arhgap21,0.7380754580449223
+core stress Oligo up,"Core_stress_genes (mouse PFC, WT stress vs naive)",PLIN4,Plin4,2.1481638856382856
+core stress Oligo up,"Core_stress_genes (mouse PFC, WT stress vs naive)",KLF9,Klf9,1.1981494751709763
+core stress Oligo up,"Core_stress_genes (mouse PFC, WT stress vs naive)",SH2B2,Sh2b2,1.8036503709936604
+core stress Oligo down,"Core_stress_genes (mouse PFC, WT stress vs naive)",FAM13C,Fam13c,-0.8801310512273129
+core stress Oligo up,"Core_stress_genes (mouse PFC, WT stress vs naive)",ZFAND4,Zfand4,2.2498967430431644
+core stress Oligo up,"Core_stress_genes (mouse PFC, WT stress vs naive)",SNX24,Snx24,0.8980089587631914
+core stress Oligo down,"Core_stress_genes (mouse PFC, WT stress vs naive)",SAMD4A,Samd4,-0.7160408530912938
+core stress Oligo up,"Core_stress_genes (mouse PFC, WT stress vs naive)",SGK1,Sgk1,1.631503725972975
+core stress Oligo up,"Core_stress_genes (mouse PFC, WT stress vs naive)",OTUD7A,Otud7a,0.9016706572756104
+core stress Oligo up,"Core_stress_genes (mouse PFC, WT stress vs naive)",USP54,Usp54,0.7688929497706773
+core stress Oligo down,"Core_stress_genes (mouse PFC, WT stress vs naive)",SLC22A23,Slc22a23,-0.8390591166070623
+core stress Oligo up,"Core_stress_genes (mouse PFC, WT stress vs naive)",AFF1,Aff1,1.344182199161431
+core stress Oligo down,"Core_stress_genes (mouse PFC, WT stress vs naive)",ZDHHC14,Zdhhc14,-0.5574062610691248
+core stress Oligo up,"Core_stress_genes (mouse PFC, WT stress vs naive)",SLC25A13,Slc25a13,1.0480463013509618
+core stress Oligo up,"Core_stress_genes (mouse PFC, WT stress vs naive)",GALNT16,Galnt16,0.8485323442106625
+core stress Oligo up,"Core_stress_genes (mouse PFC, WT stress vs naive)",ARRDC2,Arrdc2,1.6747011823584623
+core stress Oligo down,"Core_stress_genes (mouse PFC, WT stress vs naive)",PHYHIPL,Phyhipl,-0.9650264548697504
+core stress Oligo up,"Core_stress_genes (mouse PFC, WT stress vs naive)",SLC8A1,Slc8a1,0.5534916220679151
+core stress Oligo up,"Core_stress_genes (mouse PFC, WT stress vs naive)",GPATCH4,Gpatch4,1.5187163469208735
+core stress Oligo up,"Core_stress_genes (mouse PFC, WT stress vs naive)",SPOCK1,Spock1,0.8626499555160302
+core stress Oligo up,"Core_stress_genes (mouse PFC, WT stress vs naive)",C8orf44-SGK3,Sgk3,1.021451636016888
+core stress Oligo up,"Core_stress_genes (mouse PFC, WT stress vs naive)",SGK3,Sgk3,1.021451636016888
